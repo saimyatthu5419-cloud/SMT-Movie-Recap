@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="my" style="background-color:#090A0F;color:#f4f4f5;">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SMT Studio — Myanmar AI Video Dubbing &amp; Movie Recap</title>
+    <meta name="description" content="SMT Studio helps you dub videos into Burmese with AI voices, sync timelines, protect against copyright, and export ready-to-post MP4s." />
+    <meta name="keywords" content="SMT Studio, SMT Movie Recap Studio AI, Myanmar AI Voiceover, Burmese Video Dubbing, Movie Recap AI, Video Translator Myanmar" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" id="canonical-url" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="SMT Studio" />
+    <meta property="og:locale" content="my_MM" />
+    <meta property="og:url" id="og-url" />
+    <meta property="og:title" content="SMT Studio — Myanmar AI Video Dubbing &amp; Movie Recap" />
+    <meta property="og:description" content="SMT Studio helps you dub videos into Burmese with AI voices, sync timelines, protect against copyright, and export ready-to-post MP4s." />
+    <meta property="og:image" content="/smt-logo.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="SMT Studio — Myanmar AI Video Dubbing &amp; Movie Recap" />
+    <meta name="twitter:description" content="SMT Studio helps you dub videos into Burmese with AI voices, sync timelines, protect against copyright, and export ready-to-post MP4s." />
+    <meta name="twitter:image" content="/smt-logo.png" />
+    <meta name="theme-color" content="#090A0F" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="SMT Studio" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="icon" type="image/png" href="/pwa-192x192.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+Myanmar:wght@400;500;600;700;800&family=Padauk:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+Myanmar:wght@400;500;600;700;800&family=Padauk:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
+    <style>
+      @keyframes smtBootSlide {
+        0% { transform: translateX(-100%); }
+        100% { transform: translateX(260%); }
+      }
+    </style>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "SMT Studio",
+        "alternateName": "SMT Movie Recap Studio AI",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "All",
+        "inLanguage": ["my", "en"],
+        "description": "SMT Studio helps you dub videos into Burmese with AI voices, sync timelines, protect against copyright, and export ready-to-post MP4s.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+    <script>
+      (function () {
+        try {
+          var liveUrl = window.location.origin + window.location.pathname;
+          var canonicalEl = document.getElementById('canonical-url');
+          var ogUrlEl = document.getElementById('og-url');
+          if (canonicalEl) canonicalEl.setAttribute('href', liveUrl);
+          if (ogUrlEl) ogUrlEl.setAttribute('content', liveUrl);
+        } catch (e) {}
+      })();
+    </script>
+    <script>
+      (function () {
+        var recoverOnce = function () {
+          try {
+            if (window.__SMT_APP_MOUNTED__) return;
+            if (sessionStorage.getItem('smt_sw_recover')) return;
+            sessionStorage.setItem('smt_sw_recover', '1');
+            var tasks = [];
+            if ('serviceWorker' in navigator && navigator.serviceWorker.getRegistrations) {
+              tasks.push(navigator.serviceWorker.getRegistrations().then(function (regs) {
+                return Promise.all(regs.map(function (r) { return r.unregister(); }));
+              }));
+            }
+            if ('caches' in window && caches.keys) {
+              tasks.push(caches.keys().then(function (keys) {
+                return Promise.all(keys.map(function (k) { return caches.delete(k); }));
+              }));
+            }
+            Promise.all(tasks).finally(function () { window.location.reload(); });
+          } catch (e) {}
+        };
+        window.addEventListener('vite:preloadError', recoverOnce);
+        window.addEventListener('DOMContentLoaded', function () {
+          setTimeout(function () {
+            if (window.__SMT_APP_MOUNTED__) return;
+            var btn = document.getElementById('smt-boot-retry');
+            if (btn) btn.style.display = 'inline-flex';
+          }, 7000);
+          setTimeout(function () {
+            if (!window.__SMT_APP_MOUNTED__) recoverOnce();
+          }, 18000);
+        });
+      })();
+    </script>
+  </head>
+  <body style="background-color:#090A0F;color:#f4f4f5;" class="bg-[#090A0F] text-zinc-100 font-['Noto_Sans_Myanmar','Padauk','Plus_Jakarta_Sans',sans-serif] antialiased selection:bg-amber-500 selection:text-zinc-950">
+    <div id="root">
+      <div style="min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;background:#090A0F;color:#f4f4f5;font-family:sans-serif;text-align:center;">
+        <div style="width:56px;height:56px;border-radius:16px;background:#131620;border:1px solid rgba(245,158,11,0.35);display:flex;align-items:center;justify-content:center;margin-bottom:14px;overflow:hidden;">
+          <img src="/smt-logo.png" alt="SMT Studio" style="width:42px;height:42px;object-fit:contain;" />
+        </div>
+        <div style="font-size:18px;font-weight:800;letter-spacing:0.01em;color:#ffffff;">SMT Studio</div>
+        <div style="font-size:12px;color:#a1a1aa;margin-top:6px;">Myanmar AI Video Dubbing Studio ဖွင့်နေပါသည်...</div>
+        <div style="width:180px;height:4px;border-radius:999px;background:rgba(255,255,255,0.1);overflow:hidden;margin-top:16px;">
+          <div style="width:42%;height:100%;border-radius:999px;background:#f59e0b;animation:smtBootSlide 1.15s ease-in-out infinite;"></div>
+        </div>
+        <button id="smt-boot-retry" type="button" onclick="window.location.reload()" style="display:none;margin-top:18px;padding:9px 16px;border-radius:10px;border:1px solid rgba(245,158,11,0.45);background:rgba(245,158,11,0.15);color:#fcd34d;font-size:12px;font-weight:700;cursor:pointer;">
+          ပြန်လည်ဖွင့်မည် (Reload)
+        </button>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
